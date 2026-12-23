@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/hevymask/selfcn/refs/heads/main/schema.json",
-  "name": "helloWorld.ts",
   "entry": "index.ts",
+  "name": "example.ts",
   "path": "lib",
   "runtime": ["TypeScript"]
 }
